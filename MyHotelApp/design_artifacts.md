@@ -18,7 +18,7 @@ A local-deployed, JWT-secured hotel booking MVP consisting of a React (Vite + Ty
 2. User logs in (`/auth/login`) → credentials verified → JWT issued (subject = userId/email, claims = roles, expiry).
 3. React stores JWT and sends it on subsequent requests.
 4. Spring Security filter validates JWT, loads user, sets `SecurityContext`.
-5. Controllers access authenticated principal; BookingService uses it to scope data to the user.
+5. Controllers access authenticated principal; BookingService uses it to scope data to the user
 ### Request Flow (Text Diagram)
 ```text
 User (Browser)
