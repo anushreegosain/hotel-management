@@ -14,7 +14,7 @@ A local-deployed, JWT-secured hotel booking MVP consisting of a React (Vite + Ty
 - Booking APIs require JWT; backend resolves authenticated user from token and enforces ownership.
 - BookingService checks overlap via BookingRepository query before saving.
 ### Authentication Flow (JWT)
-1. User registers (`/auth/register`) → password hashed → user stored.
+1. User registers (`/auth/register`) → password hashed → user stored
 2. User logs in (`/auth/login`) → credentials verified → JWT issued (subject = userId/email, claims = roles, expiry).
 3. React stores JWT and sends it on subsequent requests.
 4. Spring Security filter validates JWT, loads user, sets `SecurityContext`.
