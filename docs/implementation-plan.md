@@ -20,7 +20,7 @@ Approved stack compliance: React + TypeScript + Vite (Frontend), Java + Spring B
 ### Scope (From Approved Backlog)
 - Jira Epic: SCRUM-218
 - User Stories: SCRUM-219, SCRUM-220, SCRUM-221
-> Note: This plan deliberately does not introduce new requirements. Detailed functional acceptance criteria remain in Jira.
+> Note: This plan deliberately does not introduce new requirements. Detailed functional acceptance criteria remain in Jira
 
 ### Technical Approach (High-level)
 
