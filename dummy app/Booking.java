@@ -20,5 +20,6 @@ public class Booking {
         this.checkOutDate = checkOutDate;
     }
 
+    
     // Getters and Setters
 }
